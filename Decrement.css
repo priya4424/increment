@@ -1,0 +1,38 @@
+.container1{
+    width: 100%;
+    padding: 25px;
+    background:aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container1 .box{
+    padding: 20px;
+    background: aqua;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+
+}
+.container1 .box h2{
+    color: white;
+
+}
+.container1 .box button{
+    padding: 8px 20px;
+    background: black;
+    border-radius: 5px;
+    border: 2px solid white;
+    color: white;
+    font-weight: 520;
+    cursor: pointer;
+    transition: all ease-in 0.25sec;
+
+}
+.container1 .box button:active{
+    scale:0.8
+}
